@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nevContainer{
+    min-height: 80px;
+    width: 100%;
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+
+}
+body{
+    background: #a5a4bf;
+    background: linear-gradient(90deg,rgba(165, 164, 191, 1) 0%, rgba(255, 255, 255, 1) 22%, rgba(224, 224, 224, 1) 100%);
+}
+nav{
+    width: 100%;
+    overflow-x: none;
+}
+#Navlists{
+    padding: 15px;
+    width:100%;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 15px;
+    margin-left: 15px;
+
+}
+#Brandname{
+    font-size: 2.9rem;
+    color: #caf0f8;
+    margin-left: 55px;
+    text-shadow: 5px 5px 10px ;
+    text-align: center;
+
+}
+.navlinks{
+    font-size: 2rem;
+    display: flex;
+    margin-right: 100px;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    
+}
+.nav-links{
+    text-decoration: none;
+    color: #caf0f8;
+}
+
+/* Main content */
+.mainContainer{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 15px 2px ;
+    
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.Gulabitems,.Katliitems{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.GleftBox,.KleftBox{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    gap: 25px;
+    padding: 25px;
+
+    
+}
+.Ingribox,.recibox{
+    font-size: 1.2rem;
+}
+.GleftBox h2,.KleftBox h2{
+    font-size: 2.5rem;
+    
+}
+
+.GleftBox h3, .KleftBox h3{
+    font-size: 1.7rem;
+}
+.GleftBox li ,.KleftBox li{
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.GrightBox,.KrightBox{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    margin: 20px -55px 25px 20px;
+    padding: 5rem;
+}
+
+.GrightBox .overlay1st {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #81818fca;
+    position: absolute;
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: all 0.5s;
+}
+.GrightBox:hover{
+    transition: all 0.5s;
+    transform: scale(1.1);
+    border-radius: 20px;
+   
+}
+.GrightBox:hover .overlay1st{
+    opacity: 1;
+}
+.KrightBox .overlay2nd{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #81818fca;
+    position: absolute;
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;
+    opacity: 0;
+    transition: all 0.5s;
+}
+.KrightBox:hover .overlay2nd{
+    opacity: 1;
+}
+.KrightBox:hover{
+    transition: all 0.5s;
+    transform: scale(1.1);
+}
+
+#GulabPic,#Kajukatli{
+    height: 350px;
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 3px,-5px -5px 10px 5px rgb(182, 181, 181);
+}
+
+/* Footer part */
+.footerbox{
+    width: 100%;
+    color: #caf0f8;
+    margin-top: 55px;
+    display: flex;
+    justify-content:center;
+    align-items: flex-end;
+    
+
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    min-height: 40px;
+}
+#footerpara{
+    font-size: 1.8rem;
+
+}
